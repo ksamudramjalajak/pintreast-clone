@@ -87,4 +87,7 @@ function onListening() {
     ? 'pipe ' + addr
     : 'port ' + addr.port;
   debug('Listening on ' + bind);
+  if (addr && typeof addr === 'object') {
+    console.log('Pintreast API listening on http://localhost:' + addr.port);
+  }
 }
